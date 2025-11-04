@@ -2,7 +2,7 @@
 Here you will find the features of Power BI.
 
 ## Detailed review 
-Power BI is a business intelligence tool which helps businesses see data in intuitive manner. It has
+Power BI provides:
 * Cloud based services
 * Accessible on smartphone 
 * Multiple dashboards
